@@ -25,7 +25,7 @@ Not a part of this tutorial. Follow tutorial on creating a remote repository on 
 cd "/C/Users/mnis0035/Desktop/Udvikling/GitTutorial/Standard-Staging-Workflow"
 ```
 IMPORTANT!
-All work done in gitBash must take place within the master folder of the project o the local pc
+All work done in gitBash must take place within the master folder of the project on the local pc
 
 ## Creating a develop branch
 
