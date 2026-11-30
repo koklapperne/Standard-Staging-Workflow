@@ -20,23 +20,30 @@ Not a part of this tutorial. Follow tutorial on creating a remote repository on 
 ## Creating local master repository on GitHub
 Not a part of this tutorial. Follow tutorial on creating a remote repository on GitHub.
 
+## Changing to the local repository
+```
+cd "/C/Users/mnis0035/Desktop/Udvikling/GitTutorial/Standard-Staging-Workflow"
+```
+IMPORTANT!
+All work done in gitBash must take place within the master folder of the project o the local pc
+
 ## Creating a develop branch
 
----
+```
 git pull --ff-only origin master
 git switch -c develop
 git push -u origin develop
----
+```
 git pull --ff-only origin master — ensures that local master is synchronized with GitHub.
 git switch -c develop — creates the local develop branch from master and switches to it.
 git push -u origin develop — creates the remote develop branch and establishes upstream tracking.
 
 ## Creating a topicA branch
----
+```
 git pull --ff-only origin develop
 git switch -c topicA
 git push -u origin topicA
----
+```
 git pull --ff-only origin develop — synchronizes the local develop branch with GitHub.
 git switch -c topicA — creates the topicA branch from develop and switches to it.
 git push -u origin topicA — creates the corresponding remote branch on GitHub and establishes upstream tracking.
@@ -48,59 +55,59 @@ If is now possible to work on topicA
 Work on topicA is now possible. The changes can be commited to the topicA branch.
 Work can be paused and resumed. Remember to access thetopicA branch before doing any work.
 IMPORTANT! Pull before starting work!
----
+```
 git switch topicA
 git pull --ff-only
----
+```
 git switch topicA — ensures that the topicA branch is checked out.
 git pull --ff-only — synchronizes with GitHub without introducing an automatic merge.
 
 When ready the changes can be comitted and pushed.
----
+```
 git add -A
 git commit -m "Work done on topicA"
 git push
----
+```
 git add -A — stages all local file changes.
 git commit -m "Work done on topicA" — commits the staged changes locally.
 git push — transfers the commits to GitHub.
 
 # Confirming changes are local to topicA
 Changing to the develop branch can confirm that changes are local to the topicA branch
----
+```
 git switch develop
----
+```
 After this it is possible to open the project text file and confirm that the changes are NOT visible.
----
+```
 git switch topicA
----
+```
 Now work can resume on topicA
 
 # Merging topicA branch to develop branch
 When topicA is resolved it can be merged with develop
----
+```
 git switch develop
 git pull --ff-only
 git merge --no-ff topicA -m "Merge of topicA"
 git push
----
+```
 git switch develop — ensures that the develop branch is checked out.
 git pull --ff-only — synchronizes the develop branch with GitHub as a precaution
 git merge --no-ff topicA -m "Merge of topicA" — merges topicA into develop
 git push — transfers the changes to GitHub.
 
 # Confirming changes are visible in develop
----
+```
 git switch develop
----
+```
 After this it is possible to open the project text file and confirm that the changes are visible.
 
 # Delete topicA branch
 When a topic is resloved in a sequetial work flow it is best practice to delete the branch
----
+```
 git branch -d topicA
 git push origin --delete topicA
----
+```
 git branch -d topicA — deletes the local topicA branch.
 git push origin --delete topicA — deletes the remote topicA branch on GitHub.
 
@@ -112,12 +119,12 @@ Do the same work on topicC branch
 
 # Merging develop branch to master branch
 When all topics has be resolved it is time to merge develop with master
----
+```
 git switch master
 git pull --ff-only
 git merge --no-ff develop -m "Merge of develop into master"
 git push
----
+```
 git switch master — ensures that the master branch is checked out.
 git pull --ff-only — synchronizes the master branch with GitHub.
 git merge --no-ff develop -m "Merge of develop into master" — merges develop into master and creates an explicit merge commit.
