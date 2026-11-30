@@ -108,8 +108,9 @@ When a topic is resloved in a sequetial work flow it is best practice to delete 
 git branch -d topicA
 git push origin --delete topicA
 ```
-git branch -d topicA — deletes the local topicA branch.
-git push origin --delete topicA — deletes the remote topicA branch on GitHub.
+git branch -d topicA — deletes the local topicA branch
+
+git push origin --delete topicA — deletes the remote topicA branch on GitHub
 
 ## Creating a topicB branch
 Do the same work on topicB branch  
