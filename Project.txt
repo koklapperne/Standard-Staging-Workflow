@@ -1,1 +1,4 @@
 This is the text file of the project. 
+topicA
+Welcome to resolving topicA. This test is dedicated to solving it. Several push and pull cycles are completed.
+This is cycle 01 
