@@ -35,6 +35,7 @@ git pull --ff-only origin master
 git switch -c develop
 git push -u origin develop
 ```
+-- ff stands for fast forward  
 git pull --ff-only origin master — ensures that local master is synchronized with GitHub  
 git switch -c develop — creates the local develop branch from master and switches to it  
 git push -u origin develop — creates the remote develop branch and establishes upstream tracking  
