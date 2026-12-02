@@ -111,7 +111,6 @@ git branch -d topicA
 git push origin --delete topicA
 ```
 git branch -d topicA — deletes the local topicA branch  
-
 git push origin --delete topicA — deletes the remote topicA branch on GitHub  
 
 ## Creating a topicB branch  
@@ -147,4 +146,35 @@ git log --oneline --graph --all --decorate
 git status — displays the current branch, uncommitted changes and synchronization status  
 git branch -a — lists all local and remote-tracking branches. The currently checked-out branch is marked with an asterisk (*)  
 git branch -vv — displays local branches, their latest commits and their upstream tracking status  
-git log --oneline --graph --all --decorate — displays a graphical representation of the commit history, including branches and merges  
+git log --oneline --graph --all --decorate — displays a graphical representation of the commit history, including branches and merges
+
+# Creating an independent copy from GitHub
+It is possible to create an independent copy of this project from GitHub. This is done by using fork on GitHub. This will copy the project to their own GitHub account.
+After this the project can be cloned to a target folder on the local computer
+```
+cd "/C/Users/localUser/Desktop/Development/GitTutorial/"
+git clone https://github.com/GitHubAccount/Standard-Staging-Workflow.git
+cd Standard-Staging-Workflow
+```
+cd "/C/Users/localUser/Desktop/Deveopment/GitTutorial/" — change to a target folder on the local computer  
+git clone https://github.com/GitHubAccount/Standard-Staging-Workflow — Creates an folder for the project and pulls the project files form the forked copy on GitHub.
+IMPORTANT! This will make a copy of the current state of the project. Not nessesary a clean one  
+IMPORTANT! Check that the local repository is correctly linked to the forked copy on GitHub   
+```
+git remote -v
+git status
+git branch -a
+```
+git remote -v — displays the connection to the remote repository  
+git status — displays the current state of the local repository
+git branch -a — displays local and remote-tracking branches
+
+# Delete topic branches if needed
+If there is many topic brnches delete them
+IMPORTANT! Do not delete develop
+```
+git branch -d topicA
+git push origin --delete topicA
+```
+git branch -d topicA — deletes the local topicA branch  
+git push origin --delete topicA — deletes the remote topicA branch on GitHub  
