@@ -9,3 +9,9 @@ Again here is a bit more text related to cycle 03. topicA only needs 03
 cycles to be resolved, so this is the last text.
 topicB
 Welcome to resolving topicB
+we forgot to introduce cycles, so here we go
+This is cycle 01
+This is cycle 02
+Here we add some text to cycle 02
+This is cycle 03
+This text will conclude topicB
