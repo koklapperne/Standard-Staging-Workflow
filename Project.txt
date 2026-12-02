@@ -7,3 +7,5 @@ Here is a bit more text related to cycle 02
 This is cycle 03
 Again here is a bit more text related to cycle 03. topicA only needs 03
 cycles to be resolved, so this is the last text.
+topicB
+Welcome to resolving topicB
