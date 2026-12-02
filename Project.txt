@@ -11,3 +11,5 @@ topicB
 Welcome to resolving topicB
 we forgot to introduce cycles, so here we go
 This is cycle 01
+This is cycle 02
+Here we add some text to cycle 02
